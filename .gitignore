@@ -1,0 +1,11 @@
+# Données confidentielles et résultats : ne jamais versionner
+data/**
+output/**
+!data/**/
+!**/.gitkeep
+*.pdf
+__pycache__/
+*.py[cod]
+.env
+cnven/
+tessdata/
